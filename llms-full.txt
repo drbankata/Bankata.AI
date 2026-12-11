@@ -1,6 +1,6 @@
 # Lexmedix
 
-> Ten Lexmedix products. Radbank, Fullcurebank, Pathbank, Treatbank, Legalbank and Facility Management SaaS turn what you say or upload into finished, checked work, and Callbank is an AI voice call desk for clinics, labs and hospitals of any size. Dxbank (LIS, RIS and MIS), Clinibank (clinic management) and Hospibank (the complete hospital information system and EMR) run on your own computers, with NABL and NABH dashboards and evidence packs built in. From ₹300 per user per month for the AI apps.
+> Eleven Lexmedix products. Radbank, Fullcurebank, Pathbank, Treatbank, Legalbank and Facility Management SaaS turn what you say or upload into finished, checked work, and Callbank is an AI voice call desk for clinics, labs and hospitals of any size. Dxbank (LIS, RIS and MIS), Clinibank (clinic management) and Hospibank (the complete hospital information system and EMR) run on your own computers, with NABL and NABH dashboards and evidence packs built in. Therapybank, practice software for wellness and therapy, also runs on your own computer, and all four take voice dictation.From ₹300 per user per month for the AI apps.
 
 Website: https://lexmedix.in/
 Founder: Dr Sudhanshu Bankata
@@ -60,6 +60,7 @@ Clinibank by Lexmedix is clinic management software, a clinic information system
 - Specialties it covers: Dental. Eye care and ophthalmology, with an optical store. Skin, hair and aesthetics. IVF and ART. Dialysis. Oncology day care. Diabetes and endocrinology. Nutrition, diet and weight loss. Paediatrics and child development. Obstetrics and gynaecology. Physiotherapy and rehabilitation. Speech, occupational and other therapies. Psychiatry, psychology, counselling and de-addiction. ENT, with a hearing-aid store. Cardiology. Endoscopy. Occupational health. AYUSH: Ayurveda with Panchakarma, and homoeopathy. Also general and family practice clinics, and polyclinics that combine any of these. Each specialty is a module, so you pay only for the ones you use.
 - Everything in Dxbank: Registration, billing, lab and radiology, reports by print, PDF and WhatsApp, backups and MIS. Clinibank is built on Dxbank, so the NABL and NABH imaging and laboratory evidence tools are all there.
 - The clinic day: Appointments and a queue, consultation with specialty forms, prescriptions, procedures and treatment plans, packages and sessions, day care, a pharmacy or optical store, and recall.
+- Voice dictation and Dictate form: A doctor, nurse or front-desk person speaks complaints, history, examination, advice, notes and remarks instead of typing them. The text appears at the cursor with OK, Undo and Retry, and medicines or words not in your clinic's lists are underlined to check. Dictate form fills a whole clinic form from one recording, with a preview before Apply. Never on a dose, money, phone or ID box. Off until your administrator turns it on and buys prepaid minutes.
 - NABH Assessment page for clinics: Pick the standard for your centre: Allopathic Clinics 2nd edition, Small Healthcare Organisations 3rd edition, Dental, Entry Level Dental, Eye Care, ART Clinics, Ayush Treatment and Wellness, or Entry Level Ayush. Every clause code gets a short label, its level (core, commitment, achievement or excellence), the register that answers it and a live count.
 - Digital health self-check: A page built on the NABH Digital Health Standards for Clinic Management Systems. Every element shows its status, the screen that answers it and a note, and it says plainly which need the network and which Clinibank does not do.
 - Fourteen clinic gap checks: Consultation notes left unsigned, a procedure with no consent or time-out, allergy not asked, a high-risk medicine not double-checked, expired stock, a scope not disinfected, a day with no biomedical waste entry. Each shows a count and the rows.
@@ -88,6 +89,7 @@ Dxbank by Lexmedix is a very advanced LIS, RIS and MIS for laboratories and imag
 - Registration and billing: A UHID for every patient, a warning for a possible duplicate, discount limits by role, cash, UPI and card, refunds, and receipts on A5 or 80 mm paper.
 - Lab results with flags: Age- and sex-wise reference ranges, high, low and critical flags, calculated tests such as LDL and eGFR, and a second look at a value that seems a typing error.
 - Approval and amendments: A technician enters and a doctor approves. A change after approval makes a new report version with a reason, and the old one is kept.
+- Voice dictation and Dictate form: Speak remarks, findings and comments instead of typing them, or say all the results of a department at once: haemoglobin 11.2, TLC 8400, platelets 2.1 lakh. A preview shows each test, what was heard and the value going in; correct it, press Apply, and nothing is saved until you press Save. Common Hindi test names are understood. Off until your administrator turns it on and buys prepaid minutes.
 - Reports your way: Print or PDF on your letterhead, and share by WhatsApp, Gmail or Outlook on the web. A long report repeats the patient details on every page.
 - Radiology booking: A board of machines and slots, an arrival step, and a clinical indication before the scan. The request card shows the patient's latest creatinine, eGFR and platelets from your lab.
 - Safety, contrast and consent: Safety questions for each type of machine, a doctor's recorded decision on a stop answer, a contrast card with an eGFR warning, consent in several languages and a three-tick time-out.
@@ -185,6 +187,7 @@ Hospibank by Lexmedix is a very advanced, complete EMR and hospital information 
 - The whole patient record on one screen: A header and a timeline from 26 sources, newest first, with filters and trend charts. Restricted items stay masked until someone breaks the glass with a reason, and every look is logged.
 - Doctors' orders, notes and results: Computerised orders for medicines, tests, imaging, procedures, diet, nursing, blood, transfer and discharge, with order sets. Verbal orders need read-back and countersign. Admission and progress notes, referrals, discharge and death summaries, and a results inbox where a critical result must be acknowledged.
 - Decision support that never acts by itself: Checks for allergy, duplicate medicines, interactions, dose range, kidney function, pregnancy, imaging safety, repeated tests and high-alert medicines. They are fixed rules you can read, every override needs a reason, and an alert never changes an order on its own.
+- Voice dictation on the wards: Progress, nursing, ICU, emergency, theatre, anaesthesia, labour, psychiatry and medico-legal notes can be spoken instead of typed. Dictate form takes the readings of a whole form at once, such as ward observations and intake and output, shows them in a preview and fills them when you press Apply. Never on doses, rates, volumes, blood bag numbers, wristbands, IDs or money. Off until your administrator turns it on and buys prepaid minutes.
 - Nursing and the bedside medicine chart: Assessments, care plans and SBAR handover. Vitals with NEWS2, PEWS and MEOWS, intake and output, and the falls, pressure injury, VTE and nutrition risk scores. At the bedside the nurse scans the wristband and the medicine, and a high-alert medicine needs a second nurse.
 - ICU and HDU: Admission and discharge criteria, an hourly flow sheet for ventilator, infusions, GCS, RASS and lines, APACHE II, SOFA and qSOFA with their inputs shown, and care bundles with device days.
 - Emergency and medico-legal cases: One-screen registration with a temporary identity, five-level triage, an emergency board, emergency codes, ambulance handover and a mass-casualty mode. A medico-legal record is sealed once signed, and police copies are numbered.
@@ -300,6 +303,37 @@ Radbank by Lexmedix is an AI reporting copilot for radiologists and other diagno
 - ₹300 per user per month
 - Try it first: ₹100 one-time. Includes ₹50 of AI credits, with every feature unlocked.
 - Pay yearly: ₹3,600 per user per year. One payment covers 12 months, with the same AI credits every month as the monthly plan. It does not renew by itself. Renew any time before it ends and the new year starts when the current one finishes.
+
+## Therapybank
+
+Page: https://lexmedix.in/therapybank/
+
+Therapybank by Lexmedix is practice management software for wellness, counselling, coaching, therapy and training practices: clients, one-to-one and group sessions, packages and memberships, online sessions, programmes, notes, billing and reminders, with voice dictation, on your own computer. It runs on your own Windows computer, from one practitioner on a laptop to a centre on a server, and the daily work needs no internet. The words on every screen follow your kind of practice: counsellor, coach or teacher; client or student; session or class.
+
+### Who it is for
+
+- Counsellors, psychologists and psychotherapists; life, career and corporate coaches; healers
+- Yoga, meditation and Pilates teachers; physiotherapists and OTs; nutritionists and dietitians; Ayurveda, naturopathy and homeopathy
+- Speech and child therapists, mother-and-child classes, spas and fitness, retreats, teacher training, corporate wellness and trainers
+
+### What it does
+
+- Made for your kind of practice: Choose your practice type at set-up and Therapybank uses your words, your menu and starter forms for your work: counselling and psychology, coaching and healing, yoga and meditation, nutrition, physiotherapy and OT, Ayurveda, naturopathy and homeopathy, speech and child therapy, mother and child, spa and fitness, training and retreats, or a practice of your own.
+- Clients and sessions: A record for each client with intake forms, consent, session notes and plans. Book single sessions or a repeating series, with your own cancellation rule.
+- Groups, classes and batches: Batches of 1 to 200 places with members, a waiting list and an attendance register. Attendance can use up a package's sessions, and a mistake can be undone.
+- Packages and memberships: Sell session packages and memberships with a balance and an end date. A list shows whose package is running out, with the renewal message ready.
+- Online sessions: Paste your own Meet, Zoom or other link on a session, a class or as a standing link. Join opens it in your browser, a list shows the reminders to send by WhatsApp or mail, and the calendar file carries no client name. Therapybank never calls Google or Zoom.
+- Programmes and courses: Ordered lessons with text and links to your own YouTube, Drive or Vimeo, enrolment of a person or a whole class, lessons due with the message ready, progress, private workbook answers and a certificate of completion made on your computer.
+- Money in your currency: One currency per practice from eleven, GST when you work in rupees, payment requests with your own payment link, receipts that carry your registration number, and refunds recorded against your own policy, with a page that prints the policy.
+- Private notes stay private: Counselling, psychotherapy, de-addiction, grief, trauma and couples notes are restricted from the start. The treating practitioner sees them; others see only that a session happened, and opening one needs a typed reason that is logged.
+- Speak your notes: Session notes, intake, plans and programme text can be spoken instead of typed. Restricted notes are dictated only if your administrator allows it, consent and risk forms are never dictated, and each person can switch their own microphone off. Off until the practice buys prepaid minutes.
+- Screening scales, carefully worded: Starter questionnaires show the score with its cut-offs as starting values for your practitioner to confirm. A score is never a diagnosis. A risk flag shows a crisis-help text that must be acknowledged, and the program never contacts anyone by itself.
+- Your own computer, or a server: One PC for a solo practitioner, or a server with a standby computer for a centre. Optional cloud backup, and Callbank to answer your phone.
+- Records you can trust: Every change is logged with what it was before and after, and nothing is deleted: a removed record can be restored. When a licence ends you can still read, print, export and back up everything.
+
+### Price
+
+- Pricing on request, sized to the team.
 
 ## Treatbank
 

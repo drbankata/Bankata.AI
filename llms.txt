@@ -1,6 +1,6 @@
 # Lexmedix
 
-> Ten Lexmedix products. Radbank, Fullcurebank, Pathbank, Treatbank, Legalbank and Facility Management SaaS turn what you say or upload into finished, checked work, and Callbank is an AI voice call desk for clinics, labs and hospitals of any size. Dxbank (LIS, RIS and MIS), Clinibank (clinic management) and Hospibank (the complete hospital information system and EMR) run on your own computers, with NABL and NABH dashboards and evidence packs built in. From ₹300 per user per month for the AI apps.
+> Eleven Lexmedix products. Radbank, Fullcurebank, Pathbank, Treatbank, Legalbank and Facility Management SaaS turn what you say or upload into finished, checked work, and Callbank is an AI voice call desk for clinics, labs and hospitals of any size. Dxbank (LIS, RIS and MIS), Clinibank (clinic management) and Hospibank (the complete hospital information system and EMR) run on your own computers, with NABL and NABH dashboards and evidence packs built in. Therapybank, practice software for wellness and therapy, also runs on your own computer, and all four take voice dictation.From ₹300 per user per month for the AI apps.
 
 Website: https://lexmedix.in/
 Founder: Dr Sudhanshu Bankata
@@ -17,15 +17,17 @@ Earlier name: Bankata.AI (the same business; the current name is Lexmedix)
 - [Legalbank](https://lexmedix.in/legalbank/): Cases, documents and arguments in one AI workspace for the whole legal team.
 - [Pathbank](https://lexmedix.in/pathbank/): Upload a lab report. Get a clear reading, the flags and the trend.
 - [Radbank](https://lexmedix.in/radbank/): Dictate only what is abnormal. Radbank writes the rest of the report.
+- [Therapybank](https://lexmedix.in/therapybank/): One program for your whole practice: clients, sessions, groups, packages, online classes, programmes and bills, with notes you can speak.
 - [Treatbank](https://lexmedix.in/treatbank/): A pile of old prescriptions and reports, turned into one clean patient history.
 
 ## Pages
 
-- [Pricing](https://lexmedix.in/pricing/): One price per user, with AI included. Plans for Radbank, Fullcurebank and Pathbank, and quotes for Treatbank, Legalbank, Facility Management SaaS, Dxbank, Clinibank, Hospibank and Callbank.
+- [Pricing](https://lexmedix.in/pricing/): One price per user, with AI included. Plans for Radbank, Fullcurebank and Pathbank, and quotes for Treatbank, Legalbank, Facility Management SaaS, Dxbank, Clinibank, Hospibank, Therapybank and Callbank.
 - [Additional Services: consulting led by Dr Sudhanshu Bankata](https://lexmedix.in/services/): Radiology reporting through RadBank Imaging Solutions, NABH and NABL radiology readiness, hospital consulting, websites, medical editing and custom digital tools for doctors, labs and hospitals.
 - [About Dr Sudhanshu Bankata](https://lexmedix.in/about/): Lexmedix was founded by Dr Sudhanshu Bankata: MBBS (Maulana Azad Medical College), MD Radiology (UCMS Delhi), MBA (Indian School of Business), NABH and NABL assessor, former hospital executive director and MD and CEO of RadBank Imaging Solutions.
 - [Contact](https://lexmedix.in/contact/): Book a demo, ask about pricing or get product updates for any Lexmedix product.
 - [Security and patient privacy](https://lexmedix.in/security/): How Lexmedix products protect patient records, reports and case files: separate data for every organisation, role-based access, encryption and links that expire.
+- [Voice dictation in Dxbank, Clinibank, Hospibank and Therapybank](https://lexmedix.in/voice-dictation/): Speak instead of type in Dxbank, Clinibank, Hospibank and Therapybank: a microphone on every text field for every role, Dictate form fills a whole form from one recording, nothing is kept, and you pay for prepaid minutes, not a monthly fee.
 - [Privacy](https://lexmedix.in/privacy/): How the Lexmedix website handles the details you send.
 - [Terms](https://lexmedix.in/terms/): Terms for using the Lexmedix website.
 
